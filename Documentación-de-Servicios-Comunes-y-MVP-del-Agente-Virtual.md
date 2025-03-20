@@ -30,8 +30,8 @@ GET /auth/me
 ### Descripción: Devuelve la información del usuario autenticado, validando el token enviado en la cabecera Authorization: Bearer token.
 
 ## Flujo de Autenticación – Diagrama de Flujo (ASCII)
-
-              [Inicio: Usuario se autentica]
+<code>             
+ [Inicio: Usuario se autentica]
                          │
                          ▼
          [Enviar Credenciales a /auth/login]
@@ -52,6 +52,9 @@ GET /auth/me
                     │
                     ▼
                   [Fin]
+</code>
+
+            
 
 
 ### Notas Técnicas
@@ -123,8 +126,8 @@ spec:
             name: agent-service
             port:
               number: 80
+<code>
 Diagrama de Flujo del API Gateway (ASCII)
-
          [Cliente realiza solicitud a crm.example.com]
                         │
                         ▼
@@ -145,3 +148,4 @@ Diagrama de Flujo del API Gateway (ASCII)
                         │
                         ▼
                   [Respuesta enviada al Cliente]
+
