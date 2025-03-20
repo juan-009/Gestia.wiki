@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h2>Módulo de Ventas</h2><h3>Introducción</h3><p><span>El módulo de Ventas forma parte del CRM modular y se centra en gestionar el pipeline de ventas, el seguimiento de leads y oportunidades, y la integración con herramientas externas. Los casos de uso a continuación describen, de forma detallada, las funcionalidades clave requeridas por el stakeholder. Se incluyen diagramas de flujo para visualizar el recorrido de la información y la lógica de negocio.</span></p><div></div><h2>1. Casos de Uso</h2><h3>Tabla de Casos de Uso</h3><div><div>
+<!--StartFragment--><h2>Documento de Casos de Uso y Diagramas de Flujo </h2><h3>Introducción</h3><p><span>El módulo de Ventas forma parte del CRM modular y se centra en gestionar el pipeline de ventas, el seguimiento de leads y oportunidades, y la integración con herramientas externas. Los casos de uso a continuación describen, de forma detallada, las funcionalidades clave requeridas por el stakeholder. Se incluyen diagramas de flujo para visualizar el recorrido de la información y la lógica de negocio.</span></p><div></div><h2>1. Casos de Uso</h2><h3>Tabla de Casos de Uso</h3><div><div>
 Caso de Uso | Descripción | Actores Involucrados | Pre-condiciones y Reglas
 -- | -- | -- | --
 Registrar Nuevo Lead | Permite que un vendedor ingrese la información básica de un nuevo lead en el sistema. | Vendedor, Sistema CRM | El lead no debe existir previamente en el sistema; se debe ingresar información mínima obligatoria (nombre, empresa, correo).
