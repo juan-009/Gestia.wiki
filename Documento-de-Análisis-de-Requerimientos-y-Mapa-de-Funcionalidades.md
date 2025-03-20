@@ -173,13 +173,13 @@ El Mapa de Funcionalidades facilita la comprensión de cómo interactúan los di
 La documentación está diseñada para ser de fácil consulta y sirve de base para el desarrollo iterativo, validación de casos de uso y elaboración de diagramas de flujo.
 
 # 6. Referencias y Documentación Relacionada
-Documento de Casos de Uso y Diagramas de Flujo – Módulo de Ventas
+[Documento de Casos de Uso y Diagramas de Flujo – Módulo de Ventas](https://github.com/juan-009/Gestia/wiki/M%C3%B3dulo-de-Ventas)
 
-Documento de Casos de Uso y Diagramas de Flujo – Módulo de Inventario
+[Documento de Casos de Uso y Diagramas de Flujo – Módulo de Inventario](https://github.com/juan-009/Gestia/wiki/M%C3%B3dulo-de-Inventario)
 
-Documentación de Servicios Comunes: Autenticación y API Gateway
+[Documentación de Servicios Comunes: Autenticación y API Gateway](https://github.com/juan-009/Gestia/wiki/Documentaci%C3%B3n-de-Servicios-Comunes-y-MVP-del-Agente-Virtual)
 
-MVP del Agente Virtual: Endpoints y Respuesta Automatizada
+[MVP del Agente Virtual: Endpoints y Respuesta Automatizada](https://github.com/juan-009/Gestia/wiki/MVP-del-Agente-Virtual-de-IA)
 
 Este documento se almacenará en el repositorio central del proyecto y se actualizará conforme se realicen ajustes o se integren nuevas funcionalidades. Si surgen dudas o se requieren ampliaciones en alguna sección, se podrán generar issues para su seguimiento y revisión.
 
